@@ -4,6 +4,7 @@ To connect to the CCI, there are multiple landing pads that you can SSH to.
 * blp02.ccni.rpi.edu
 * blp03.ccni.rpi.edu
 * blp04.ccni.rpi.edu
+
 Command Example
 ssh username@blp01.ccni.rpi.edu
 
