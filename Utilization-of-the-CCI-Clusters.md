@@ -34,7 +34,12 @@ scratch and scratch-shared
 * temporary staging area for performing computation
 * periodically be purged of files that have not be accessed in more than 56 days
 
+## Connecting to Cluster
+ssh nplfen01
 
 ## Scheduling Jobs
-
-
+Interactive session - fast access to gpus for debugging
+*salloc -t 100 --gres=gpu:4
+*ssh "$SLURM_JOB_NODELIST"
+-t is the time you expect your job to complete under
+--gres=gpu:4 number of gpus requested
